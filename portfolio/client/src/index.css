@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+.mesh-bg {
+  background: radial-gradient(circle at 20% 20%, #2563eb33, transparent 35%),
+    radial-gradient(circle at 80% 0%, #9333ea33, transparent 40%),
+    radial-gradient(circle at 70% 70%, #06b6d433, transparent 35%);
+}
