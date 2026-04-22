@@ -1,4 +1,4 @@
-import React from "react";import 
+import React from "react";
 import { motion } from "framer-motion";
 import { useState } from "react";
 
@@ -7,10 +7,6 @@ const Navbar = ({ darkMode, toggleDarkMode }) => {
   const [activeSection, setActiveSection] = useState("home");
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-
-  <div className="bg-red-500 text-white p-10 text-3xl font-bold">
-  If this is red, Tailwind is working.
-</div>
   const navItems = [
     { name: "Home", link: "#home" },
     { name: "About", link: "#about" },
