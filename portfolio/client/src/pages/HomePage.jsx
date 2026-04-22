@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { Helmet } from "react-helmet-async";
 import { useState } from "react";
 import SectionWrapper from "../components/SectionWrapper";
+import profilePhoto from "../../profile.jpg";
 
 function HomePage() {
   const [photoError, setPhotoError] = useState(false);
@@ -25,7 +26,7 @@ function HomePage() {
             <div className="flex h-full w-full items-center justify-center overflow-hidden rounded-full bg-slate-900">
               {!photoError ? (
                 <img
-                  src="/profile.jpg"
+                  src={profilePhoto}
                   alt="Madhav Gaikwad"
                   className="h-full w-full object-cover"
                   onError={() => setPhotoError(true)}
