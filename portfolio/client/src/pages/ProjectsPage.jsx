@@ -26,6 +26,25 @@ function ProjectsPage() {
       liveDemoUrl: "https://staynest-demo.example.com",
       insight:
         "This project helped me understand full-stack architecture, API design, and managing complex state between frontend and backend.",
+    },{
+      id:2,
+      title:"Government complaint portal",
+      tagline:"Turning Public Concerns into Digital Solutions.",
+      story:"I built this government complaint portal to simulate how a modern digital governance platform manages citizen complaints, tracks their progress, and streamlines communication between citizens and government authorities.",
+      features: [
+  "Citizen registration and secure authentication",
+  "Online complaint submission and management",
+  "Complaint status tracking and updates",
+  "Admin dashboard for complaint management",
+  "Complaint categorization and priority handling",
+  "Role-based access control",
+  "RESTful API integration",
+  "Error handling and validation",
+  "Responsive user interface",
+],
+  technologies :["Node.js", "Express.js" ,"MongoDB"],
+  githubUrl : "https://github.com/MadhavGaikwad9/gov-complaint-portal",
+  insight : "Built to simulate a real-world government platform, focusing on transparent complaint tracking, efficient administration, and seamless citizen communication."
     },
     {
       id: 2,

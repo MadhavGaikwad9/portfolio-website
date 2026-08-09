@@ -7,6 +7,7 @@ import adobeDesignFundamentalsAiFile from "../assets/certifications/adobe-design
 import canvaMillionaireTrackFile from "../assets/certifications/canva-millionaire-track.jpg.jpg";
 import simplilearnFrontendFile from "../assets/certifications/simplilearn-frontend.jpg.jpg";
 import microsoftCopilotDreamDestinationFile from "../assets/certifications/microsoft-copilot-dream-destination.jpg.jpg";
+import tcsGaikwadMadhavFile from "../assets/certifications/TCS-Gaikwad-madhav.jpg";
 
 const certifications = [
   {
@@ -68,6 +69,16 @@ const certifications = [
       "Built AI-assisted creative outputs using Microsoft Copilot tools.",
     credentialUrl: "#",
     image: microsoftCopilotDreamDestinationFile,
+  },
+  {
+    id: "TCS-Gaikwad-madhav",
+    title: "TCS iON Career Edge - AI Foundation",
+    issuer: "TCS",
+    year: "2026",
+    details:
+      "Learned Generative Ai and machine learning.",
+    credentialUrl: "#",
+    image: tcsGaikwadMadhavFile,
   },
 ];
 
