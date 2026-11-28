@@ -80,6 +80,12 @@ const skillGroups = [
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
       },
       {
+        name:"SQL",
+        description:
+        "Design relational databases, write complex queries, and manage structured data efficiently.",
+        icon:"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+      },
+      {
         name: "Mongoose",
         description:
           "Use schema models, validation rules, and relationships in Node apps.",
