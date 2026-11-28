@@ -9,40 +9,30 @@ const skillGroups = [
     skills: [
       {
         name: "HTML",
-        level: "Advanced",
-        progress: 92,
         description:
           "Build semantic, accessible page structures for maintainable interfaces.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
       },
       {
         name: "CSS",
-        level: "Advanced",
-        progress: 90,
         description:
           "Craft responsive layouts, modern design systems, and polished UI states.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
       },
       {
         name: "JavaScript",
-        level: "Advanced",
-        progress: 90,
         description:
           "Create interactive client experiences and reusable app-level logic.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
       },
       {
         name: "React",
-        level: "Advanced",
-        progress: 88,
         description:
           "Develop scalable SPA architecture with reusable components and hooks.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
       },
       {
         name: "Tailwind CSS",
-        level: "Advanced",
-        progress: 86,
         description:
           "Ship consistent, utility-first styling patterns quickly across projects.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg",
@@ -55,32 +45,24 @@ const skillGroups = [
     skills: [
       {
         name: "Node.js",
-        level: "Advanced",
-        progress: 88,
         description:
           "Build server-side features and business logic for web applications.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
       },
       {
         name: "Express.js",
-        level: "Advanced",
-        progress: 87,
         description:
           "Design modular API layers with middleware, validation, and routing.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg",
       },
       {
         name: "REST APIs",
-        level: "Advanced",
-        progress: 86,
         description:
           "Develop robust endpoints with clear contracts and predictable responses.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg",
       },
       {
         name: "Authentication & Security",
-        level: "Intermediate",
-        progress: 72,
         description:
           "Implement JWT/session auth patterns and protect route-level access.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jsonwebtokens/jsonwebtokens-original.svg",
@@ -93,16 +75,12 @@ const skillGroups = [
     skills: [
       {
         name: "MongoDB",
-        level: "Advanced",
-        progress: 85,
         description:
           "Model flexible schemas and optimize queries for production scenarios.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
       },
       {
         name: "Mongoose",
-        level: "Advanced",
-        progress: 84,
         description:
           "Use schema models, validation rules, and relationships in Node apps.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongoose/mongoose-original.svg",
@@ -115,24 +93,18 @@ const skillGroups = [
     skills: [
       {
         name: "Java",
-        level: "Advanced",
-        progress: 82,
         description:
           "Practice OOP patterns, DSA problem solving, and backend fundamentals.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
       },
       {
         name: "JavaScript",
-        level: "Advanced",
-        progress: 90,
         description:
           "Use across full stack development to connect frontend and backend.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
       },
       {
         name: "Python",
-        level: "Beginner",
-        progress: 52,
         description:
           "Use for scripting, quick automations, and solving basic algorithm tasks.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
@@ -145,40 +117,30 @@ const skillGroups = [
     skills: [
       {
         name: "Git",
-        level: "Advanced",
-        progress: 84,
         description:
           "Manage branch workflows, clean commits, and collaborative development.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
       },
       {
         name: "GitHub",
-        level: "Advanced",
-        progress: 83,
         description:
           "Work with pull requests, issue tracking, and deployment integrations.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
       },
       {
         name: "VS Code",
-        level: "Advanced",
-        progress: 88,
         description:
           "Use productive editor workflows, debugging, and extension-driven tooling.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg",
       },
       {
         name: "Postman",
-        level: "Advanced",
-        progress: 80,
         description:
           "Validate API contracts, automate request collections, and test responses.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg",
       },
       {
         name: "Linux",
-        level: "Intermediate",
-        progress: 70,
         description:
           "Operate through CLI tools for development workflows and server basics.",
         icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg",
@@ -186,15 +148,6 @@ const skillGroups = [
     ],
   },
 ];
-
-const levelStyle = {
-  Beginner:
-    "border-emerald-400/40 bg-emerald-500/15 text-emerald-200 dark:text-emerald-300",
-  Intermediate:
-    "border-amber-400/40 bg-amber-500/15 text-amber-200 dark:text-amber-300",
-  Advanced:
-    "border-cyan-400/40 bg-cyan-500/15 text-cyan-200 dark:text-cyan-300",
-};
 
 function SkillsPage() {
   return (
@@ -271,34 +224,6 @@ function SkillsPage() {
                       {skill.description}
                     </p>
 
-                    <div className="mb-3 flex items-center justify-between">
-                      <span
-                        className={`rounded-full border px-2.5 py-1 text-[11px] font-semibold tracking-wide ${levelStyle[skill.level]}`}
-                      >
-                        {skill.level}
-                      </span>
-                      <p className="text-xs font-medium text-slate-400">
-                        Proficiency
-                      </p>
-                    </div>
-
-                    <div className="h-2 overflow-hidden rounded-full bg-slate-700/70">
-                      <motion.div
-                        initial={{ width: 0 }}
-                        whileInView={{ width: `${skill.progress}%` }}
-                        viewport={{ once: true, amount: 0.4 }}
-                        transition={{ duration: 0.9, ease: "easeOut" }}
-                        className="h-full rounded-full bg-gradient-to-r from-cyan-400 via-blue-500 to-violet-500"
-                      />
-                    </div>
-                    <div className="mt-2 flex items-center justify-between">
-                      <p className="text-[11px] uppercase tracking-wide text-slate-500">
-                        Skill confidence
-                      </p>
-                      <p className="text-[11px] font-semibold text-slate-400">
-                        {skill.progress}%
-                      </p>
-                    </div>
                   </motion.article>
                 ))}
               </div>
