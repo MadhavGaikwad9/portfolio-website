@@ -7,7 +7,7 @@ import profilePhoto from "../../profile.jpg";
 
 function HomePage() {
   const [photoError, setPhotoError] = useState(false);
-  const RESUME_VIEW_URL = "https://drive.google.com/file/d/1QZZ9biKgXWHE5_C9nVwZI8JgES2WFE_W/preview";
+  const RESUME_VIEW_URL = "https://drive.google.com/file/d/1HlBtwbvCKDzh424E02RxHXaH2m0UIrQU/view?usp=drive_link";
   const GITHUB_USERNAME = "MadhavGaikwad9";
   const LEETCODE_USERNAME = "GaikwadMadhav";
 

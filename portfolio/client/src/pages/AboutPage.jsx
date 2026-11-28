@@ -12,13 +12,13 @@ function AboutPage() {
     {
       title: "Who I Am",
       description:
-        "I am Madhav Gaikwad, a 2nd year B.Tech Computer Science Engineering student. I am focused on becoming a developer who builds real impact through code.",
+        "I am Madhav Gaikwad, a 3rd year B.Tech Computer Science Engineering student. I am focused on becoming a developer who builds real impact through code.",
       icon: UserCircle2,
     },
     {
       title: "My Passion",
       description:
-        "Software development and problem solving drive me every day. I enjoy turning ideas into products and challenges into learning opportunities.",
+        "Software engineer and problem solving drive me every day. I enjoy turning ideas into products and challenges into learning opportunities.",
       icon: Code2,
     },
     {
